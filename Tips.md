@@ -1,1 +1,1 @@
-1. Transfer protocol must be connection connection oriented.
+1. Transfer protocol must be connection oriented.
