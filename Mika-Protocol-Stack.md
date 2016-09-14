@@ -1,4 +1,4 @@
-Mika Protocol Stack has four layers protocol.
+Mika Protocol Stack has four layer protocols.
 ## Proxy Protocol
 Socks5, HTTP Proxy etc.
 ## Mika Protocol
